@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         YouTube to mpv button
-// @version      v1.5
+// @version      v1.6
 // @namespace    zydezu
 // @description  Open YouTube links in mpv (title button + right-click menu)
 // @match        https://*.youtube.com/*
@@ -36,11 +36,11 @@
         circle.setAttribute('r', '29');
         circle.setAttribute('fill', 'none');
         circle.setAttribute('stroke', '#ffffff');
-        circle.setAttribute('stroke-width', '2');
+        circle.setAttribute('stroke-width', '4');
         g.appendChild(circle);
 
         const tri = document.createElementNS(SVG_NS, 'path');
-        tri.setAttribute('d', 'M 24 20 L 24 40 L 38 30 Z');
+        tri.setAttribute('d', 'M 22 18 Q 20 30 22 42 Q 31 38 40 30 Q 31 22 22 18 Z');
         tri.setAttribute('fill', '#ffffff');
         tri.setAttribute('stroke', 'none');
         g.appendChild(tri);
